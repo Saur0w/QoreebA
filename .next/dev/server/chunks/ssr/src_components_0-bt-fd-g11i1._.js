@@ -133,8 +133,8 @@ function Loader({ onComplete }) {
             const tl = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline();
             tl.to(counter, {
                 value: 100,
-                duration: 2,
-                ease: "power2.inOut",
+                duration: 5,
+                ease: "none",
                 onUpdate: ()=>{
                     if (percentRef.current) {
                         percentRef.current.textContent = `${Math.round(counter.value)}%`;
@@ -142,7 +142,7 @@ function Loader({ onComplete }) {
                 }
             }).to(lineRef.current, {
                 scaleX: 1,
-                duration: 2,
+                duration: 5.5,
                 ease: "power2.inOut"
             }, "<").to(loaderRef.current, {
                 opacity: 0,

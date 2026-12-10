@@ -185,11 +185,11 @@ __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e
 function Loader(t0) {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "005721f0ad867be1bf988e111f586daf1e29a9d4f575a2328fa7b611f52eedc9") {
+    if ($[0] !== "1780fa8f66e46a7aa39c736563e7263860e862466ed16bb1e6eed8d84347cb4f") {
         for(let $i = 0; $i < 8; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "005721f0ad867be1bf988e111f586daf1e29a9d4f575a2328fa7b611f52eedc9";
+        $[0] = "1780fa8f66e46a7aa39c736563e7263860e862466ed16bb1e6eed8d84347cb4f";
     }
     const { onComplete } = t0;
     const loaderRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
@@ -240,8 +240,8 @@ function Loader(t0) {
                         const tl = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline();
                         tl.to(counter, {
                             value: 100,
-                            duration: 2,
-                            ease: "power2.inOut",
+                            duration: 5,
+                            ease: "none",
                             onUpdate: ()=>{
                                 if (percentRef.current) {
                                     percentRef.current.textContent = `${Math.round(counter.value)}%`;
@@ -249,7 +249,7 @@ function Loader(t0) {
                             }
                         }).to(lineRef.current, {
                             scaleX: 1,
-                            duration: 2,
+                            duration: 5.5,
                             ease: "power2.inOut"
                         }, "<").to(loaderRef.current, {
                             opacity: 0,

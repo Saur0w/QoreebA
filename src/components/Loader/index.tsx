@@ -42,8 +42,8 @@ export default function Loader({ onComplete }: LoaderProps) {
 
             tl.to(counter, {
                 value: 100,
-                duration: 2,
-                ease: "power2.inOut",
+                duration: 5,
+                ease: "none",
                 onUpdate: () => {
                     if (percentRef.current) {
                         percentRef.current.textContent = `${Math.round(counter.value)}%`;
@@ -52,7 +52,7 @@ export default function Loader({ onComplete }: LoaderProps) {
             })
                 .to(lineRef.current, {
                     scaleX: 1,
-                    duration: 2,
+                    duration: 5.5,
                     ease: "power2.inOut"
                 }, "<")
                 .to(loaderRef.current, {
