@@ -1,0 +1,25 @@
+/* [project]/src/app/africadrylands_8788ebdc.module.css [app-client] (css) */
+@font-face {
+  font-family: africaDrylands;
+  src: url("../media/AfricaTrial_Drylands-s.p.3gpg543emhivj.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: africaDrylands Fallback;
+  src: local(Arial);
+  ascent-override: 69.92%;
+  descent-override: 22.42%;
+  line-gap-override: 8.27%;
+  size-adjust: 120.85%;
+}
+
+.africadrylands_8788ebdc-module__kQr-JW__className {
+  font-family: africaDrylands, africaDrylands Fallback;
+}
+
+.africadrylands_8788ebdc-module__kQr-JW__variable {
+  --font-display: "africaDrylands", "africaDrylands Fallback";
+}
+
+/*# sourceMappingURL=src_app_africadrylands_8788ebdc_module_css_1igg3k2-ikub5._.single.css.map*/

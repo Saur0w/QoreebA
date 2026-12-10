@@ -1,0 +1,3 @@
+module.exports=[47334,a=>{"use strict";var b=a.i(87924),c=a.i(71985),d=a.i(26304),e=a.i(16925),f=a.i(72131);function g(){let a=(0,f.useRef)(null);return(0,b.jsx)("section",{className:c.default.landing,ref:a})}d.f.registerPlugin(e.f),a.s(["default",0,function(){return(0,b.jsx)(b.Fragment,{children:(0,b.jsx)(g,{})})}],47334)},71985,a=>{a.v({landing:"UcjOSa_landing"})}];
+
+//# sourceMappingURL=src_components_0cwch8c4hh9kk._.js.map

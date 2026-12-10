@@ -1,0 +1,29 @@
+/* [project]/src/app/neuemontreal_ea76f963.module.css [app-client] (css) */
+@font-face {
+  font-family: neueMontreal;
+  src: url("../media/NeueMontreal_Medium-s.p.1_93gqbie6njr.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: neueMontreal Fallback;
+  src: local(Arial);
+  ascent-override: 100.13%;
+  descent-override: 23.36%;
+  line-gap-override: 0.0%;
+  size-adjust: 97.19%;
+}
+
+.neuemontreal_ea76f963-module__s_cpsa__className {
+  font-family: neueMontreal, neueMontreal Fallback;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.neuemontreal_ea76f963-module__s_cpsa__variable {
+  --font-neue-montreal: "neueMontreal", "neueMontreal Fallback";
+}
+
+/*# sourceMappingURL=src_app_neuemontreal_ea76f963_module_css_1igg3k2-ikub5._.single.css.map*/

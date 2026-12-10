@@ -4,11 +4,80 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="" />
+    <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Header/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Header/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Header/style.module.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Header/style.module.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tsconfig.tsbuildinfo" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.tsbuildinfo" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0196337139675384" />
+      <entry key="MS500" value="1.9933988445717492" />
+      <entry key="S2" value="3.2638651712038063" />
+      <entry key="S5" value="3.679369683560844" />
+      <entry key="S10" value="3.834960307752867" />
+      <entry key="S30" value="3.9439008667464996" />
+      <entry key="S60" value="3.9718123797745575" />
+      <entry key="M2" value="3.985871500290052" />
+      <entry key="M5" value="3.994340251952788" />
+      <entry key="M10" value="3.9971687327230696" />
+      <entry key="M15" value="3.9981121787298313" />
+      <entry key="M30" value="3.999055934453701" />
+      <entry key="H1" value="3.9995279284924625" />
+      <entry key="H2" value="3.9997639545618116" />
+      <entry key="H4" value="3.999881974859698" />
+      <entry key="D1" value="3.999980328806995" />
+      <entry key="W1" value="3.999997189821335" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7979733800425692" />
+      <entry key="MS500" value="1.9357234081458305" />
+      <entry key="S2" value="3.2462615846907017" />
+      <entry key="S5" value="3.671920126651216" />
+      <entry key="S10" value="3.831159361366948" />
+      <entry key="S30" value="3.9426161290362067" />
+      <entry key="S60" value="3.971167737650493" />
+      <entry key="M2" value="3.985548606797464" />
+      <entry key="M5" value="3.99421095664265" />
+      <entry key="M10" value="3.9971040620381992" />
+      <entry key="M15" value="3.998069059818899" />
+      <entry key="M30" value="3.999034372436904" />
+      <entry key="H1" value="3.9995171468435773" />
+      <entry key="H2" value="3.9997585635772275" />
+      <entry key="H4" value="3.999879279327368" />
+      <entry key="D1" value="3.999979879546046" />
+      <entry key="W1" value="3.999997125641064" />
+    </decayedShown>
   </component>
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -17,6 +86,7 @@
   "keyToString": {
     "git-widget-placeholder": "main",
     "javascript.preferred.runtime.type.id": "node",
+    "node.js.selected.package.tslint": "(autodetect)",
     "ts.external.directory.path": "D:\\Projects\\qoreeb\\node_modules\\typescript\\lib"
   }
 }]]></component>
