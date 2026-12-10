@@ -282,7 +282,7 @@
 /* [project]/src/app/globals.css [app-client] (css) */
 :root {
   --bg-paper: #dcd9d0;
-  --ink-primary: #141413;
+  --ink-primary: #2b2e30;
   --ink-muted: #1414138f;
   --header-height: 80px;
   --page-gutter: clamp(1.25rem, 2.8vw, 2.5rem);

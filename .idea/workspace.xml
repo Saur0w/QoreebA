@@ -5,93 +5,176 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;">
+      <change afterPath="$PROJECT_DIR$/src/app/about/AboutClient.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/playground/PlayGroundClient.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/playground/components/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/playground/components/style.module.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/playground/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/work/WorkClient.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/work/components/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/work/components/style.module.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/work/page.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/about/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/about/page.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/globals.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/layout.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/Header/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Header/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Header/style.module.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Header/style.module.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tsconfig.tsbuildinfo" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.tsbuildinfo" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript JSX File" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Saur0w"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Saur0w/QoreebA.git",
+    "accountId": "95a89994-e55a-464c-90e0-07b6a93a54d0"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0196337139675384" />
-      <entry key="MS500" value="1.9933988445717492" />
-      <entry key="S2" value="3.2638651712038063" />
-      <entry key="S5" value="3.679369683560844" />
-      <entry key="S10" value="3.834960307752867" />
-      <entry key="S30" value="3.9439008667464996" />
-      <entry key="S60" value="3.9718123797745575" />
-      <entry key="M2" value="3.985871500290052" />
-      <entry key="M5" value="3.994340251952788" />
-      <entry key="M10" value="3.9971687327230696" />
-      <entry key="M15" value="3.9981121787298313" />
-      <entry key="M30" value="3.999055934453701" />
-      <entry key="H1" value="3.9995279284924625" />
-      <entry key="H2" value="3.9997639545618116" />
-      <entry key="H4" value="3.999881974859698" />
-      <entry key="D1" value="3.999980328806995" />
-      <entry key="W1" value="3.999997189821335" />
+      <entry key="MS100" value="1.0002455368859253" />
+      <entry key="MS500" value="1.2569163664058833" />
+      <entry key="S2" value="2.1826248941970587" />
+      <entry key="S5" value="2.7879136656837007" />
+      <entry key="S10" value="3.236562238006827" />
+      <entry key="S30" value="4.843485318398415" />
+      <entry key="S60" value="8.846735581377905" />
+      <entry key="M2" value="17.29096040427336" />
+      <entry key="M5" value="37.744378053997146" />
+      <entry key="M10" value="57.915630131343455" />
+      <entry key="M15" value="69.08214883061662" />
+      <entry key="M30" value="84.33154027253474" />
+      <entry key="H1" value="94.15936690840925" />
+      <entry key="H2" value="99.79546502346884" />
+      <entry key="H4" value="102.82203704439286" />
+      <entry key="D1" value="105.45940254783841" />
+      <entry key="W1" value="105.92249820946874" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="7.271110825036997E-81" />
+      <entry key="S2" value="9.404149201725445E-21" />
+      <entry key="S5" value="1.2387874535778117E-8" />
+      <entry key="S10" value="1.709955222190348E-4" />
+      <entry key="S30" value="0.12389473918429635" />
+      <entry key="S60" value="0.7512147280311933" />
+      <entry key="M2" value="2.4788491910356596" />
+      <entry key="M5" value="8.824979057269186" />
+      <entry key="M10" value="16.283983712285753" />
+      <entry key="M15" value="20.659694543777928" />
+      <entry key="M30" value="26.851151132126102" />
+      <entry key="H1" value="30.95461159035538" />
+      <entry key="H2" value="33.34320753085985" />
+      <entry key="H4" value="34.63574074433831" />
+      <entry key="D1" value="35.767428446629495" />
+      <entry key="W1" value="35.96664536475348" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7979733800425692" />
-      <entry key="MS500" value="1.9357234081458305" />
-      <entry key="S2" value="3.2462615846907017" />
-      <entry key="S5" value="3.671920126651216" />
-      <entry key="S10" value="3.831159361366948" />
-      <entry key="S30" value="3.9426161290362067" />
-      <entry key="S60" value="3.971167737650493" />
-      <entry key="M2" value="3.985548606797464" />
-      <entry key="M5" value="3.99421095664265" />
-      <entry key="M10" value="3.9971040620381992" />
-      <entry key="M15" value="3.998069059818899" />
-      <entry key="M30" value="3.999034372436904" />
-      <entry key="H1" value="3.9995171468435773" />
-      <entry key="H2" value="3.9997585635772275" />
-      <entry key="H4" value="3.999879279327368" />
-      <entry key="D1" value="3.999979879546046" />
-      <entry key="W1" value="3.999997125641064" />
+      <entry key="MS100" value="0.9594748960281506" />
+      <entry key="MS500" value="1.2405540053341488" />
+      <entry key="S2" value="2.1670811206352854" />
+      <entry key="S5" value="2.758772036794753" />
+      <entry key="S10" value="3.204715817114018" />
+      <entry key="S30" value="4.931128667552879" />
+      <entry key="S60" value="9.53692409193639" />
+      <entry key="M2" value="19.679545159232614" />
+      <entry key="M5" value="46.45194342400161" />
+      <entry key="M10" value="74.09624130571255" />
+      <entry key="M15" value="89.65648649023713" />
+      <entry key="M30" value="111.12901455721915" />
+      <entry key="H1" value="125.08368093231451" />
+      <entry key="H2" value="133.12254744478972" />
+      <entry key="H4" value="137.4494554082088" />
+      <entry key="D1" value="141.22540641265033" />
+      <entry key="W1" value="141.88893912436563" />
     </decayedShown>
   </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NI5QCOQCKvkfJqX1QzLmhs7R1v" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
     "javascript.preferred.runtime.type.id": "node",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "ts.external.directory.path": "D:\\Projects\\qoreeb\\node_modules\\typescript\\lib"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Projects\qoreeb\src\components" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.Next.js: server-side">
+    <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
+      <method v="2" />
+    </configuration>
+    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;" />
+      <created>1796921728575</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796921728575</updated>
+      <workItem from="1796921729929" duration="1991000" />
+    </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="&quot;Header&quot;" />

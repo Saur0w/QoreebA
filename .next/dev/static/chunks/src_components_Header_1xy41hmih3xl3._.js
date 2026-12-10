@@ -23,7 +23,7 @@ var _s = __turbopack_context__.k.signature();
 const NAV_LINKS = [
     {
         label: "Works",
-        href: "/"
+        href: "/work"
     },
     {
         label: "About",
@@ -50,11 +50,11 @@ function formatDesignerTime(date) {
 function Header() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(16);
-    if ($[0] !== "842a624fa8362f66056aa7f88df40a80dbf1cd90ef6344c8e164e41169f6a0b3") {
+    if ($[0] !== "4015f9c42ec21875504665fea72a9fc34196a5bd1b7b80a73028a01c9e988c47") {
         for(let $i = 0; $i < 16; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "842a624fa8362f66056aa7f88df40a80dbf1cd90ef6344c8e164e41169f6a0b3";
+        $[0] = "4015f9c42ec21875504665fea72a9fc34196a5bd1b7b80a73028a01c9e988c47";
     }
     const pathname = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["usePathname"])();
     const [timeLabel, setTimeLabel] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");

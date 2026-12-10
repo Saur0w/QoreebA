@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import styles from "./style.module.scss";
 
 const NAV_LINKS = [
-  { label: "Works", href: "/" },
+  { label: "Works", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Playground", href: "/playground" },
 ] as const;

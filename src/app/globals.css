@@ -1,6 +1,6 @@
 :root {
   --bg-paper: #dcd9d0;
-  --ink-primary: #141413;
+  --ink-primary: #2B2E30;
   --ink-muted: rgba(20, 20, 19, 0.56);
   --header-height: 80px;
   --page-gutter: clamp(1.25rem, 2.8vw, 2.5rem);
