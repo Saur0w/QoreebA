@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  images: {
+    qualities: [75, 85],
+  },
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,

@@ -7,11 +7,35 @@ import { useRef } from "react";
 
 gsap.registerPlugin(useGSAP);
 
-export default function Header() {
-    const headerRef = useRef<HTMLElement>(null);
-    return (
-        <header className={styles.header} ref={headerRef}>
+interface NavProps {
+  id: string;
+  link: string;
+}
 
-        </header>
-    );
+const NAV_LINKS: NavProps[] = [
+  {
+    id: "Works",
+    link: "/"
+  },
+  {
+    id: "About",
+    link: "/"
+  },
+  {
+    id: "Playground",
+    link: "/"
+  }
+];
+
+export default function Header() {
+  return (
+    <header className={styles.header}>
+      <div className={styles.logo}>
+
+      </div>
+      <nav className={styles.nav}>
+        
+      </nav>
+    </header>
+  )
 }

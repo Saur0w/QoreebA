@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
+import Header from "@/components/Header";
+import bgImage from "../../public/images/bg.jpg";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -33,7 +36,22 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
       <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+      <div className="global-bg" aria-hidden="true">
+        <Image
+            src={bgImage}
+            alt=""
+            fill
+            preload
+            placeholder="blur"
+            sizes="100vw"
+            className="global-bg-image"
+        />
+        <div className="global-bg-veil" />
+      </div>
+      <Header />
+      <main id="main-content">{children}</main>
+      </body>
       </html>
   );
 }
