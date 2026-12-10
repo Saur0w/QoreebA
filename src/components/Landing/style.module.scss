@@ -5,3 +5,13 @@
   width: 100%;
   z-index: 1;
 }
+
+.content {
+  height: 100%;
+  width: 100%;
+  padding: var(--header-height) var(--page-gutter) 2rem;
+
+  &[data-ready="false"] [data-landing-reveal] {
+    opacity: 0;
+  }
+}

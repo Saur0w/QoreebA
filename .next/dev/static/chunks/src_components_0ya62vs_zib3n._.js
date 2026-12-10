@@ -72,13 +72,14 @@ __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e
 function Landing() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(2);
-    if ($[0] !== "44f6cd434184e3d53c30103afd4ad8fca1ecca00539e9f1ac402d72dfddcf62f") {
+    if ($[0] !== "0aab1a1be1dc52b869ab7df2bb924a948cb5e102a27170daadfdee5f7f5bce42") {
         for(let $i = 0; $i < 2; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "44f6cd434184e3d53c30103afd4ad8fca1ecca00539e9f1ac402d72dfddcf62f";
+        $[0] = "0aab1a1be1dc52b869ab7df2bb924a948cb5e102a27170daadfdee5f7f5bce42";
     }
     const landingRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
         t0 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -86,7 +87,7 @@ function Landing() {
             ref: landingRef
         }, void 0, false, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 20,
+            lineNumber: 22,
             columnNumber: 10
         }, this);
         $[1] = t0;
@@ -95,7 +96,7 @@ function Landing() {
     }
     return t0;
 }
-_s(Landing, "PpuAbAisOQenayTeO/T6PdAxQfQ=");
+_s(Landing, "Bm/fwpdH7auX/gYUZUQjBrq1o3E=");
 _c = Landing;
 var _c;
 __turbopack_context__.k.register(_c, "Landing");

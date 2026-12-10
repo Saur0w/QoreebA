@@ -8,3 +8,51 @@
   font-family: var(--font-neue-montreal), var(--font-geist-sans), sans-serif;
   color: var(--ink-primary);
 }
+
+.bottomBar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.label {
+  font-size: 0.94rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.track {
+  position: relative;
+  display: block;
+  flex: 1;
+  height: 1px;
+  overflow: hidden;
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  display: block;
+  background-color: var(--ink-primary);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.percent {
+  min-width: 4ch;
+  text-align: right;
+  font-size: 0.94rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
