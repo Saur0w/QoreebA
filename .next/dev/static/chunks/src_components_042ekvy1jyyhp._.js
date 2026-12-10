@@ -184,15 +184,16 @@ var _s = __turbopack_context__.k.signature();
 __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].registerPlugin(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"]);
 function Loader(t0) {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "1780fa8f66e46a7aa39c736563e7263860e862466ed16bb1e6eed8d84347cb4f") {
-        for(let $i = 0; $i < 8; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(9);
+    if ($[0] !== "927a860609768eb0192e12937ed020d7240e454933fa716f9bc3fd79b09174de") {
+        for(let $i = 0; $i < 9; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "1780fa8f66e46a7aa39c736563e7263860e862466ed16bb1e6eed8d84347cb4f";
+        $[0] = "927a860609768eb0192e12937ed020d7240e454933fa716f9bc3fd79b09174de";
     }
     const { onComplete } = t0;
     const loaderRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const labelRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const lineRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const percentRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const onCompleteRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(onComplete);
@@ -251,14 +252,27 @@ function Loader(t0) {
                             scaleX: 1,
                             duration: 5.5,
                             ease: "power2.inOut"
-                        }, "<").to(loaderRef.current, {
+                        }, "<").to(lineRef.current, {
+                            scaleX: 0,
+                            duration: 0.85,
                             opacity: 0,
-                            duration: 0.45,
-                            ease: "power2.out",
+                            ease: "expo.inOut"
+                        }).to([
+                            labelRef.current,
+                            percentRef.current
+                        ], {
+                            yPercent: -110,
+                            duration: 0.75,
+                            stagger: 0.08,
+                            ease: "power3.inOut"
+                        }, "-=0.55").to(loaderRef.current, {
+                            clipPath: "inset(0% 0% 100% 0%)",
+                            duration: 0.9,
+                            ease: "expo.inOut",
                             onComplete: ()=>{
                                 onCompleteRef.current();
                             }
-                        });
+                        }, "-=0.35");
                     }
                 }["Loader[useGSAP() > mm.add()]"]);
             }
@@ -276,11 +290,19 @@ function Loader(t0) {
     let t5;
     if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
         t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-            children: "Pls be patient"
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].textMask,
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                ref: labelRef,
+                children: "Pls be patient"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Loader/index.tsx",
+                lineNumber: 115,
+                columnNumber: 44
+            }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/Loader/index.tsx",
-            lineNumber: 104,
+            lineNumber: 115,
             columnNumber: 10
         }, this);
         $[6] = t5;
@@ -289,66 +311,80 @@ function Loader(t0) {
     }
     let t6;
     if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].loader,
-            ref: loaderRef,
-            "aria-label": "Loading portfolio",
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].bottomBar,
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].left,
-                        children: [
-                            t5,
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].track,
-                                "aria-hidden": "true",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].fill,
-                                    ref: lineRef
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Loader/index.tsx",
-                                    lineNumber: 111,
-                                    columnNumber: 209
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/Loader/index.tsx",
-                                lineNumber: 111,
-                                columnNumber: 159
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/Loader/index.tsx",
-                        lineNumber: 111,
-                        columnNumber: 126
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].percent,
-                        ref: percentRef,
-                        children: "0%"
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].left,
+            children: [
+                t5,
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].track,
+                    "aria-hidden": "true",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].fill,
+                        ref: lineRef
                     }, void 0, false, {
                         fileName: "[project]/src/components/Loader/index.tsx",
-                        lineNumber: 111,
-                        columnNumber: 268
+                        lineNumber: 122,
+                        columnNumber: 93
                     }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/src/components/Loader/index.tsx",
-                lineNumber: 111,
-                columnNumber: 92
-            }, this)
-        }, void 0, false, {
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Loader/index.tsx",
+                    lineNumber: 122,
+                    columnNumber: 43
+                }, this)
+            ]
+        }, void 0, true, {
             fileName: "[project]/src/components/Loader/index.tsx",
-            lineNumber: 111,
+            lineNumber: 122,
             columnNumber: 10
         }, this);
         $[7] = t6;
     } else {
         t6 = $[7];
     }
-    return t6;
+    let t7;
+    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].loader,
+            ref: loaderRef,
+            "aria-label": "Loading portfolio",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].bottomBar,
+                children: [
+                    t6,
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].textMask} ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].percentMask}`,
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].percent,
+                            ref: percentRef,
+                            children: "0%"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Loader/index.tsx",
+                            lineNumber: 129,
+                            columnNumber: 191
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Loader/index.tsx",
+                        lineNumber: 129,
+                        columnNumber: 130
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Loader/index.tsx",
+                lineNumber: 129,
+                columnNumber: 92
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Loader/index.tsx",
+            lineNumber: 129,
+            columnNumber: 10
+        }, this);
+        $[8] = t7;
+    } else {
+        t7 = $[8];
+    }
+    return t7;
 }
-_s(Loader, "t1FMbO/Uul5qgsmErhKfaKXF0jM=", false, function() {
+_s(Loader, "RG3jbrClWN5qnObjT+jpX5eqm0Q=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"]
     ];
@@ -369,6 +405,8 @@ __turbopack_context__.v({
   "left": "style-module-scss-module__WzKZ7a__left",
   "loader": "style-module-scss-module__WzKZ7a__loader",
   "percent": "style-module-scss-module__WzKZ7a__percent",
+  "percentMask": "style-module-scss-module__WzKZ7a__percentMask",
+  "textMask": "style-module-scss-module__WzKZ7a__textMask",
   "track": "style-module-scss-module__WzKZ7a__track",
 });
 }),

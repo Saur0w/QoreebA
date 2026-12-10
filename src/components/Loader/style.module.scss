@@ -7,6 +7,9 @@
   padding: 0 var(--page-gutter) clamp(1.25rem, 2.5vw, 2rem);
   font-family: var(--font-neue-montreal), var(--font-geist-sans), sans-serif;
   color: var(--ink-primary);
+  clip-path: inset(0% 0% 0% 0%);
+  /* Optional: add bg if you want Header hidden behind Loader until reveal */
+  /* background: var(--bg-paper) url("/images/bg.jpg") center / cover no-repeat; */
 }
 
 .bottomBar {
@@ -24,9 +27,16 @@
   gap: clamp(1rem, 2.5vw, 2.25rem);
 }
 
+.textMask {
+  display: inline-flex;
+  overflow: hidden;
+}
+
 .label {
+  display: inline-block;
   font-size: 0.94rem;
   font-weight: 500;
+  line-height: 1.25;
   letter-spacing: -0.01em;
   white-space: nowrap;
 }
@@ -48,11 +58,16 @@
   transform-origin: left center;
 }
 
-.percent {
+.percentMask {
   min-width: 4ch;
-  text-align: right;
+  justify-content: flex-end;
+}
+
+.percent {
+  display: inline-block;
   font-size: 0.94rem;
   font-weight: 500;
+  line-height: 1.25;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.01em;
 }

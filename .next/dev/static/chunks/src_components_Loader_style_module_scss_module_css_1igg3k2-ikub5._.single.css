@@ -4,6 +4,7 @@
   padding: 0 var(--page-gutter) clamp(1.25rem, 2.5vw, 2rem);
   font-family: var(--font-neue-montreal), var(--font-geist-sans), sans-serif;
   color: var(--ink-primary);
+  clip-path: inset(0%);
   align-items: flex-end;
   display: flex;
   position: fixed;
@@ -25,11 +26,18 @@
   display: flex;
 }
 
+.style-module-scss-module__WzKZ7a__textMask {
+  display: inline-flex;
+  overflow: hidden;
+}
+
 .style-module-scss-module__WzKZ7a__label {
   letter-spacing: -.01em;
   white-space: nowrap;
   font-size: .94rem;
   font-weight: 500;
+  line-height: 1.25;
+  display: inline-block;
 }
 
 .style-module-scss-module__WzKZ7a__track {
@@ -49,13 +57,18 @@
   transform: scaleX(0);
 }
 
+.style-module-scss-module__WzKZ7a__percentMask {
+  justify-content: flex-end;
+  min-width: 4ch;
+}
+
 .style-module-scss-module__WzKZ7a__percent {
-  text-align: right;
   font-variant-numeric: tabular-nums;
   letter-spacing: -.01em;
-  min-width: 4ch;
   font-size: .94rem;
   font-weight: 500;
+  line-height: 1.25;
+  display: inline-block;
 }
 
 /*# sourceMappingURL=src_components_Loader_style_module_scss_module_css_1igg3k2-ikub5._.single.css.map*/

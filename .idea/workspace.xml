@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;" />
+    <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/logs/next-development.log" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/logs/next-development.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Loader/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Loader/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Loader/style.module.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Loader/style.module.scss" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -155,7 +160,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796921728575</updated>
-      <workItem from="1796921729929" duration="4542000" />
+      <workItem from="1796921729929" duration="5639000" />
     </task>
     <servers />
   </component>
