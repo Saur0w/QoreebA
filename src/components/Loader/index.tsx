@@ -22,8 +22,7 @@ export default function Loader({ onComplete }: LoaderProps) {
     onCompleteRef.current = onComplete;
   }, [onComplete]);
 
-  useGSAP(
-    () => {
+  useGSAP(() => {
       const mm = gsap.matchMedia();
 
       mm.add("(prefers-reduced-motion: reduce)", () => {

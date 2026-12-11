@@ -6,9 +6,57 @@
   <component name="ChangeListManager">
     <list default="true" id="9bf8c112-5ebb-436b-9de5-3e3e1d2a657e" name="Changes" comment="&quot;Header&quot;">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000024.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000025.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000029.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000030.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000032.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000033.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000037.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000038.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000040.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000041.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000042.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000043.del" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000045.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000046.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000049.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000051.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000052.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000054.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000057.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000059.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000061.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000066.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000070.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000075.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000077.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000079.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000080.del" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000083.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000084.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000085.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000088.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000089.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000090.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000091.sst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000092.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/00000093.del" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/CURRENT" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/CURRENT" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/LOG" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/cache/turbopack/v16.4.6-54b876b6/LOG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/lock" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.next/dev/logs/next-development.log" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/logs/next-development.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/server/app/page_client-reference-manifest.js" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/server/app/page_client-reference-manifest.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/server/chunks/ssr/src_components_0-bt-fd-g11i1._.js" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/server/chunks/ssr/src_components_0-bt-fd-g11i1._.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/server/chunks/ssr/src_components_0-bt-fd-g11i1._.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/server/chunks/ssr/src_components_0-bt-fd-g11i1._.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/server/preview-props.json" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/server/preview-props.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/static/chunks/_219uq1sj0q91c._.js" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/static/chunks/_219uq1sj0q91c._.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/static/chunks/src_components_042ekvy1jyyhp._.js" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/static/chunks/src_components_042ekvy1jyyhp._.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/static/chunks/src_components_042ekvy1jyyhp._.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/static/chunks/src_components_042ekvy1jyyhp._.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.next/dev/trace" beforeDir="false" afterPath="$PROJECT_DIR$/.next/dev/trace" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Landing/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Landing/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Landing/style.module.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Landing/style.module.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/Loader/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Loader/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Loader/style.module.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Loader/style.module.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,81 +73,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Saur0w"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Saur0w&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Saur0w/QoreebA.git",
-    "accountId": "95a89994-e55a-464c-90e0-07b6a93a54d0"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Saur0w/QoreebA.git&quot;,
+    &quot;accountId&quot;: &quot;95a89994-e55a-464c-90e0-07b6a93a54d0&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000280483052" />
-      <entry key="S60" value="1.0007732555270659" />
-      <entry key="M2" value="1.1661303920092807" />
-      <entry key="M5" value="7.688154897105146" />
-      <entry key="M10" value="32.86914889794896" />
-      <entry key="M15" value="59.63977567384614" />
-      <entry key="M30" value="116.17210613311485" />
-      <entry key="H1" value="167.1591137436344" />
-      <entry key="H2" value="202.19310942337015" />
-      <entry key="H4" value="222.85826328920095" />
-      <entry key="D1" value="241.95737867252234" />
-      <entry key="W1" value="245.4177448906775" />
+      <entry key="MS500" value="1.000000000000678" />
+      <entry key="S2" value="1.0010048928498831" />
+      <entry key="S5" value="1.0873107383055325" />
+      <entry key="S10" value="1.498012697942259" />
+      <entry key="S30" value="4.026710808888303" />
+      <entry key="S60" value="7.79757661037565" />
+      <entry key="M2" value="16.20216749450146" />
+      <entry key="M5" value="43.44879959976906" />
+      <entry key="M10" value="78.60361945984744" />
+      <entry key="M15" value="103.99910323132049" />
+      <entry key="M30" value="163.28151669064786" />
+      <entry key="H1" value="240.77550796585766" />
+      <entry key="H2" value="312.3153435946288" />
+      <entry key="H4" value="362.43269281768085" />
+      <entry key="D1" value="414.31265296244067" />
+      <entry key="W1" value="424.30125416380014" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.8016086957338517E-126" />
-      <entry key="S5" value="9.06644221630432E-51" />
-      <entry key="S10" value="1.9440154598244103E-25" />
-      <entry key="S30" value="2.397831413369513E-8" />
-      <entry key="S60" value="5.969088919830784E-4" />
-      <entry key="M2" value="0.11464221416862562" />
-      <entry key="M5" value="3.8660150588926845" />
-      <entry key="M10" value="16.280368867519577" />
-      <entry key="M15" value="28.413701663623254" />
-      <entry key="M30" value="52.83227409381213" />
-      <entry key="H1" value="74.27272844967695" />
-      <entry key="H2" value="88.85684207123168" />
-      <entry key="H4" value="97.42545085302217" />
-      <entry key="D1" value="105.3287536662119" />
-      <entry key="W1" value="106.7593230952055" />
+      <entry key="MS100" value="8.234221859838876E-172" />
+      <entry key="MS500" value="6.075262245781414E-35" />
+      <entry key="S2" value="3.4924990602956997E-9" />
+      <entry key="S5" value="8.113496884744035E-4" />
+      <entry key="S10" value="0.06021699894842893" />
+      <entry key="S30" value="1.239934574896818" />
+      <entry key="S60" value="3.0770713935684078" />
+      <entry key="M2" value="6.005900656570477" />
+      <entry key="M5" value="11.717071005196813" />
+      <entry key="M10" value="16.731780873223556" />
+      <entry key="M15" value="20.972977830215978" />
+      <entry key="M30" value="36.592363878249756" />
+      <entry key="H1" value="62.9924643788879" />
+      <entry key="H2" value="89.41234354997958" />
+      <entry key="H4" value="108.46011965096179" />
+      <entry key="D1" value="128.4632222841468" />
+      <entry key="W1" value="132.33997366695618" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.726334915006219E-4" />
-      <entry key="MS500" value="0.1767766952966369" />
-      <entry key="S2" value="0.6484197773255048" />
-      <entry key="S5" value="0.8408964152537145" />
-      <entry key="S10" value="0.9170040432046712" />
-      <entry key="S30" value="0.9715319918503538" />
-      <entry key="S60" value="0.987015955970442" />
-      <entry key="M2" value="1.2718493721467834" />
-      <entry key="M5" value="11.527012895498027" />
-      <entry key="M10" value="49.09281033432654" />
-      <entry key="M15" value="87.98486134576642" />
-      <entry key="M30" value="168.93689072778383" />
-      <entry key="H1" value="241.38288077028068" />
-      <entry key="H2" value="291.0201981265208" />
-      <entry key="H4" value="320.2672760661624" />
-      <entry key="D1" value="347.2831515772732" />
-      <entry key="W1" value="352.17663591544147" />
+      <entry key="MS100" value="0.009485897534336301" />
+      <entry key="MS500" value="0.3939269430247931" />
+      <entry key="S2" value="0.7928913552157438" />
+      <entry key="S5" value="0.9857398964047204" />
+      <entry key="S10" value="1.4685687623683865" />
+      <entry key="S30" value="5.1438328248016365" />
+      <entry key="S60" value="10.750723370647524" />
+      <entry key="M2" value="22.078880340900554" />
+      <entry key="M5" value="55.0345260986509" />
+      <entry key="M10" value="95.22613921295654" />
+      <entry key="M15" value="124.87869543457737" />
+      <entry key="M30" value="199.80004994709972" />
+      <entry key="H1" value="303.7110882336343" />
+      <entry key="H2" value="401.68954619637947" />
+      <entry key="H4" value="470.8702708944024" />
+      <entry key="D1" value="542.7715122946983" />
+      <entry key="W1" value="556.6405877872185" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NI5QCOQCKvkfJqX1QzLmhs7R1v" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -108,24 +156,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "js.debugger.nextJs.config.created.client": "true",
-    "js.debugger.nextJs.config.created.server": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "D:\\Projects\\qoreeb\\node_modules\\typescript\\lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\Projects\\qoreeb\\node_modules\\typescript\\lib&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\Projects\qoreeb\src\components" />
@@ -161,6 +209,9 @@
       <option name="presentableId" value="Default" />
       <updated>1796921728575</updated>
       <workItem from="1796921729929" duration="5639000" />
+      <workItem from="1796980803910" duration="2888000" />
+      <workItem from="1797001153391" duration="1344000" />
+      <workItem from="1797010038094" duration="950000" />
     </task>
     <servers />
   </component>
