@@ -60,8 +60,37 @@
   }
 
   &[data-phase="expanded"] {
-    
+    left: 0;
+    bottom: var(--stack-bottom);
+    width: 100%;
+    height: var(--card-h);
+    padding-left: var(--page-gutter, 2rem);
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: clamp(0.75rem, 1.25vw, 1.5rem);
+    z-index: 2;
+
+    .card {
+      position: relative;
+      flex-shrink: 0;
+      width: var(--card-w);
+      height: var(--card-h);
+    }
   }
+}
+
+.card {
+  will-change: transform;
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  clip-path: inset(100% 0% 0% 0%);
+  will-change: clip-path;
 }
 
 .image {

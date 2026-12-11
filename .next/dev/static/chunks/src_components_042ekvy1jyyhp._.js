@@ -58,10 +58,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/src/components/Landing/style.module.scss [app-client] (css module)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/gsap/index.js [app-client] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/gsap/Flip.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@gsap/react/src/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$index$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/Loader/index.tsx [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/gsap/Flip.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-client] (ecmascript) <export Image as default>");
 ;
 var _s = __turbopack_context__.k.signature();
@@ -74,7 +74,7 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
-__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].registerPlugin(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Flip"], __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"]);
+__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].registerPlugin(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"], __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Flip"]);
 const IMG = [
     {
         url: "/images/flip/1.png"
@@ -94,15 +94,16 @@ const IMG = [
 ];
 function Landing() {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(10);
-    if ($[0] !== "66e86d728589045a009d208c5d3fa6cd78dc88902511a396baaf66d1278a424d") {
-        for(let $i = 0; $i < 10; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(16);
+    if ($[0] !== "064fd913eda5aa7f0dd12d991c048140af51dd2a38d4b9e880f62ace462924ac") {
+        for(let $i = 0; $i < 16; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "66e86d728589045a009d208c5d3fa6cd78dc88902511a396baaf66d1278a424d";
+        $[0] = "064fd913eda5aa7f0dd12d991c048140af51dd2a38d4b9e880f62ace462924ac";
     }
     const landingRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const galleryRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const hasFlippedRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false);
     const [isLoaded, setIsLoaded] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
@@ -117,74 +118,203 @@ function Landing() {
     }
     const handleLoadComplete = t0;
     let t1;
-    if ($[2] !== isLoaded) {
-        t1 = !isLoaded && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$index$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+    let t2;
+    if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
+        t1 = ({
+            "Landing[useGSAP()]": ()=>{
+                const gallery = galleryRef.current;
+                if (!gallery) {
+                    return;
+                }
+                const cardInners = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(`.${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardInner}`);
+                const images = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(`.${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].image}`);
+                const mm = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].matchMedia();
+                mm.add("(prefers-reduced-motion: reduce)", {
+                    "Landing[useGSAP() > mm.add()]": ()=>{
+                        gallery.dataset.phase = "expanded";
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(cardInners, {
+                            clipPath: "inset(0% 0% 0% 0%)"
+                        });
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(images, {
+                            scale: 1
+                        });
+                    }
+                }["Landing[useGSAP() > mm.add()]"]);
+                mm.add("(prefers-reduced-motion: no-preference)", {
+                    "Landing[useGSAP() > mm.add()]": ()=>{
+                        const reversedInners = [
+                            ...cardInners
+                        ].reverse();
+                        const reversedImages = [
+                            ...images
+                        ].reverse();
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(cardInners, {
+                            clipPath: "inset(100% 0% 0% 0%)"
+                        });
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(images, {
+                            scale: 1.12
+                        });
+                        const tl = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline({
+                            delay: 0.35
+                        });
+                        reversedInners.forEach({
+                            "Landing[useGSAP() > mm.add() > reversedInners.forEach()]": (inner, i)=>{
+                                const startAt = i * 0.85;
+                                tl.to(inner, {
+                                    clipPath: "inset(0% 0% 0% 0%)",
+                                    duration: 0.75,
+                                    ease: "power3.inOut"
+                                }, startAt).to(reversedImages[i], {
+                                    scale: 1,
+                                    duration: 0.9,
+                                    ease: "power3.out"
+                                }, startAt);
+                            }
+                        }["Landing[useGSAP() > mm.add() > reversedInners.forEach()]"]);
+                    }
+                }["Landing[useGSAP() > mm.add()]"]);
+            }
+        })["Landing[useGSAP()]"];
+        t2 = {
+            scope: landingRef
+        };
+        $[2] = t1;
+        $[3] = t2;
+    } else {
+        t1 = $[2];
+        t2 = $[3];
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"])(t1, t2);
+    let t3;
+    if ($[4] !== isLoaded) {
+        t3 = ({
+            "Landing[useGSAP()]": ()=>{
+                if (!isLoaded || hasFlippedRef.current) {
+                    return;
+                }
+                const gallery_0 = galleryRef.current;
+                if (!gallery_0) {
+                    return;
+                }
+                hasFlippedRef.current = true;
+                const cards = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(`.${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].card}`);
+                const cardInners_0 = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(`.${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardInner}`);
+                if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                    gallery_0.dataset.phase = "expanded";
+                    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(cardInners_0, {
+                        clipPath: "inset(0% 0% 0% 0%)"
+                    });
+                    return;
+                }
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(cardInners_0, {
+                    clipPath: "inset(0% 0% 0% 0%)"
+                });
+                gallery_0.dataset.phase = "queue";
+                const state = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Flip"].getState(cards);
+                gallery_0.dataset.phase = "expanded";
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$Flip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Flip"].from(state, {
+                    duration: 1.35,
+                    ease: "expo.inOut",
+                    stagger: 0.085,
+                    absolute: true,
+                    scale: true,
+                    clearProps: "zIndex"
+                });
+            }
+        })["Landing[useGSAP()]"];
+        $[4] = isLoaded;
+        $[5] = t3;
+    } else {
+        t3 = $[5];
+    }
+    let t4;
+    if ($[6] !== isLoaded) {
+        t4 = {
+            scope: landingRef,
+            dependencies: [
+                isLoaded
+            ]
+        };
+        $[6] = isLoaded;
+        $[7] = t4;
+    } else {
+        t4 = $[7];
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"])(t3, t4);
+    let t5;
+    if ($[8] !== isLoaded) {
+        t5 = !isLoaded && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Loader$2f$index$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             onComplete: handleLoadComplete
         }, void 0, false, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 48,
+            lineNumber: 167,
             columnNumber: 23
         }, this);
-        $[2] = isLoaded;
-        $[3] = t1;
+        $[8] = isLoaded;
+        $[9] = t5;
     } else {
-        t1 = $[3];
+        t5 = $[9];
     }
-    let t2;
-    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].gallery,
+    let t6;
+    if ($[10] === Symbol.for("react.memo_cache_sentinel")) {
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             ref: galleryRef,
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].gallery,
             "data-phase": "stacked",
             children: IMG.map(_LandingIMGMap)
         }, void 0, false, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 56,
+            lineNumber: 175,
             columnNumber: 10
         }, this);
-        $[4] = t2;
+        $[10] = t6;
     } else {
-        t2 = $[4];
+        t6 = $[10];
     }
-    let t3;
-    if ($[5] !== isLoaded) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t7;
+    if ($[11] !== isLoaded) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].content,
             "data-ready": isLoaded,
-            children: t2
+            children: t6
         }, void 0, false, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 63,
+            lineNumber: 182,
             columnNumber: 10
         }, this);
-        $[5] = isLoaded;
-        $[6] = t3;
+        $[11] = isLoaded;
+        $[12] = t7;
     } else {
-        t3 = $[6];
+        t7 = $[12];
     }
-    let t4;
-    if ($[7] !== t1 || $[8] !== t3) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+    let t8;
+    if ($[13] !== t5 || $[14] !== t7) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].landing,
             ref: landingRef,
             children: [
-                t1,
-                t3
+                t5,
+                t7
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 71,
+            lineNumber: 190,
             columnNumber: 10
         }, this);
-        $[7] = t1;
-        $[8] = t3;
-        $[9] = t4;
+        $[13] = t5;
+        $[14] = t7;
+        $[15] = t8;
     } else {
-        t4 = $[9];
+        t8 = $[15];
     }
-    return t4;
+    return t8;
 }
-_s(Landing, "+Fb7CobijWkZcAAeHFJyrWqVxW4=");
+_s(Landing, "lICaIA4xGJ7Myb83nF41jc+PwyY=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"],
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"]
+    ];
+});
 _c = Landing;
 function _LandingIMGMap(item, index) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -199,20 +329,21 @@ function _LandingIMGMap(item, index) {
                 alt: `Featured work ${index + 1}`,
                 fill: true,
                 priority: true,
+                sizes: "(max-width: 768px) 62vw, 23vw",
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Landing$2f$style$2e$module$2e$scss__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].image
             }, void 0, false, {
                 fileName: "[project]/src/components/Landing/index.tsx",
-                lineNumber: 83,
+                lineNumber: 202,
                 columnNumber: 63
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/Landing/index.tsx",
-            lineNumber: 83,
+            lineNumber: 202,
             columnNumber: 29
         }, this)
     }, item.url, false, {
         fileName: "[project]/src/components/Landing/index.tsx",
-        lineNumber: 81,
+        lineNumber: 200,
         columnNumber: 10
     }, this);
 }
@@ -226,6 +357,7 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 
 __turbopack_context__.v({
   "card": "style-module-scss-module__UcjOSa__card",
+  "cardInner": "style-module-scss-module__UcjOSa__cardInner",
   "content": "style-module-scss-module__UcjOSa__content",
   "gallery": "style-module-scss-module__UcjOSa__gallery",
   "image": "style-module-scss-module__UcjOSa__image",
